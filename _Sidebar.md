@@ -1,5 +1,5 @@
 <details>
-<summary>$$\color{#fc6c85}\mathrm{\large{A \space Guide \space to \space Grid \space Coupling \space in \space FMS}}$$</summary>
+<summary>$$\color{#fc6c85}\mathrm{\large{Guide \space to \space Grid \space Coupling \space in \space FMS}}$$</summary>
 
 * [[ The Grid Specification File (grid_spec.nc) | a-guide-to-grid-coupling-in-fms#the-grid-specification-file ]]
 * [[ Grids at Coupled Model Runtime | a-guide-to-grid-coupling-in-fms#grids-at-coupled-model-runtime ]]
