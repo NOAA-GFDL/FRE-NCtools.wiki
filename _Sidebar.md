@@ -22,7 +22,7 @@
   * [[Exchange Grid | exchange-grid#exchange-grid-definition]] 
   * [[Setup_conserve_interp_gpu | setup-conserve-interp-gpu#setup-conserve-interp-gpu]]
   * [[Creating the exchange grid | creating-the-exchange-grid-gpu#creating-the-exchange-grid]]
-  * [[Do_scapar_interp_gpu | do-scalar-conserve-interp-gpu#do-scalar-conserve-interp]]
+  * [[Do_scalar_interp_gpu | do-scalar-conserve-interp-gpu#do-scalar-conserve-interp]]
 
 </details>
 
