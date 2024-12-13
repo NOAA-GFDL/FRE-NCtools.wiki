@@ -1,13 +1,8 @@
 ## [Instructions for generating stretched input grids](#instructions-for-generating-stretched-input-grids) 
 
+by **Miguel Zuniga**, _May 2022_
 
-A stretched grid generation is not much different from regular cubed-sphere grid generation.
-
-The cubed-sphere grid is a projection of a cube onto the surface of a sphere represented as six adjoining grid faces which seamlessly cover the whole globe.
-
-There are only a few additional arguments added to the already available make_hgrid program in order to accomplish this task.
-
-Initially, to start a grid generation user must set the Schmidt transformation to create a stretched grid, which is a set of linearly independent vectors into a set of orthonormal vectors that span the same space spanned by the original set.
+A stretched grid generation is not much different from regular cubed-sphere grid generation.The cubed-sphere grid is a projection of a cube onto the surface of a sphere represented as six adjoining grid faces which seamlessly cover the whole globe.There are only a few additional arguments added to the already available make_hgrid program in order to accomplish this task.Initially, to start a grid generation user must set the Schmidt transformation to create a stretched grid, which is a set of linearly independent vectors into a set of orthonormal vectors that span the same space spanned by the original set.
 
 ### [Instructions For Remapping A Diagnostic Regional History File](#Instructions-for-remapping-a-diagnostic-regional-history-file)
 
