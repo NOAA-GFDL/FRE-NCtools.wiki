@@ -1,4 +1,10 @@
 <details>
+<summary>$$\color{#fc6c85}\mathrm{\large{Home}}$$ </summary>
+
+* [[Home]]
+</details>
+
+<details>
 <summary>$$\color{#fc6c85}\mathrm{\large{Guide \space to \space Grid \space Coupling \space in \space FMS}}$$</summary>
 
 * [[ The Grid Specification File (grid_spec.nc) | a-guide-to-grid-coupling-in-fms#the-grid-specification-file ]]
