@@ -1,4 +1,4 @@
-## Instructions for generating stretched input grids.
+## [Instructions for generating stretched input grids](#instructions-for-generating-stretched-input-grids) 
 
 
 A stretched grid generation is not much different from regular cubed-sphere grid generation.
@@ -9,7 +9,7 @@ There are only a few additional arguments added to the already available make_hg
 
 Initially, to start a grid generation user must set the Schmidt transformation to create a stretched grid, which is a set of linearly independent vectors into a set of orthonormal vectors that span the same space spanned by the original set.
 
-### Instructions For Remapping A Diagnostic Regional History File:
+### [Instructions For Remapping A Diagnostic Regional History File](#Instructions-for-remapping-a-diagnostic-regional-history-file)
 
 Case:
 Cubed-Sphere stretched grid
@@ -66,7 +66,7 @@ fregrid --input_mosaic regional_mosaic.nc --nlon 512 --nlat 88 \
 --scalar_field <fields to be remapped>  \
 --lonBegin 275.75 --lonEnd 288.75 --latBegin 42.25 --latEnd 45.0
 
-### Instructions For Remapping A Nested Domain:
+### [Instructions For Remapping A Nested Domain](#instructions-for-remapping-a-nested-domain)
 
 Make your horizontal model native grid file, in this case a stretched nest (1.5 factor and 3x refinement):
 make_hgrid --grid_type gnomonic_ed --nlon 1536 --grid_name C768_grid \
