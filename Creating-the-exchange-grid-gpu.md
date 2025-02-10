@@ -33,7 +33,7 @@ _for each input cell ij1_ <br/>
 * get input cell information (as listed in get_upbound_nxcells)
 * compute approx_nxcells_b4_ij1.  This value is approximate to the array index of the first exchange grid cell formed from ij1 and is the
  cumulative sum of approx_nxgrid_per_ij1 values over all cells before ij1. <br/><br/>
-    **#pragma acc parallel seq...** <br/><br/>
+    **#pragma acc parallel seq...** <br/>
     _for each output cell ij2 where ij2_start[ij1]_ $\le$ _ij2_ $\le$ _ij2\_end[ij1]_
     * get ij2 cell information from output_grid_cell struct
     * check if cells overlap ([[see diagram | creating-the-exchange-grid-gpu#additional-information]])
