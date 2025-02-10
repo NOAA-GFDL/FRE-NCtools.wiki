@@ -32,7 +32,7 @@ _for each input cell ij1_ <br/>
 * int ixcell=0: initialize ixcell that will keep track of the number of exchange grid cells formed from cell ij1 
 * get input cell information (as listed in get_upbound_nxcells)
 * compute approx_nxcells_b4_ij1.  This value is approximate to the array index of the first exchange grid cell formed from ij1 and is the
- cumulative sum of approx_nxgrid_per_ij1 values over all cells before ij1. <br/>
+ cumulative sum of approx_nxgrid_per_ij1 values over all cells before ij1. <br/><br/>
     **#pragma acc parallel seq...** <br/><br/>
     _for each output cell ij2 where ij2_start[ij1]_ $\le$ _ij2_ $\le$ _ij2\_end[ij1]_
     * get ij2 cell information from output_grid_cell struct
