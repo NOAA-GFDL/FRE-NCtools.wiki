@@ -5,8 +5,6 @@ The most computationally intensive component of conservative remapping is the ex
 </p>
 In the figure above where the black squares represent the output grid cells and the pink squares the input grid cells, the colored polygons formed by the overlapping input and output grid cells are the exchange grid cells.  Fregrid_gpu, as with fregrid, supports exchange grid cells that have up to 8 vertices and can handle commonly used grids such at cubed-sphere, latxlon, and tripolar grids.
 
-$${\color{#fc6c85}\large{\<\>\<\>\<\>}}$$
-
 ## [Remapping](#remapping)
 For first order conservative methods, data is remapped to the output grid by 
 ```math
@@ -20,12 +18,9 @@ v_j = \sum_i w_{ij}\space(v_i + \nabla v_i \dot dr_{ij})
 ```
 takes into account the first order term in the data remapping series expansion where $$\nabla v_i$$ is the gradient of $$v_i$$ and $$dr_{ij}$$ is the difference betweeen centroid points for input cell $$i$$ and exchange cell $$ij$$. Second order remapping requires this additional centroid-related computations and will take longer.
 
-$${\color{#fc6c85}\large{\<\>\<\>\<\>}}$$
-
 
 ## [Additional resources](#additional-resources)
 * [Jones, P.W.: First- and Second-Order Conservative Remapping Schemes for Grids in Spherical Coordinates, _Mon. Wea. Rev._, **127**, 2204-2210](https://journals.ametsoc.org/view/journals/mwre/127/9/1520-0493_1999_127_2204_fasocr_2.0.co_2.xml)
 
 * [Taylor, K. E.: Truly conserving with conservative remapping methods, _Geosci. Model Dev._, **17**, 415–430](https://gmd.copernicus.org/articles/17/415/2024/)
 
-$${\color{#fc6c85}\large{\<\>\<\>\<\>}}$$
